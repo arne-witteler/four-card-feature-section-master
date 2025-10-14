@@ -7,7 +7,7 @@
 }
 
 header {
-  max-width: 550px;
+  max-width: 35rem;
 }
 
 header p {
@@ -78,8 +78,9 @@ p {
   margin-bottom: 1rem;
 }
 
-.card__list-item-content img {
-  float: right;
+.icon-wrapper {
+  display: flex;
+  justify-content: flex-end;
 }
 
 .supervisor {
@@ -114,7 +115,7 @@ p {
   color: hsl(228, 45%, 44%);
 }
 
-@media (max-width: 1439px) {
+@media (max-width: 90rem) {
 
   h1, h2 {
     font-size: 24px;
