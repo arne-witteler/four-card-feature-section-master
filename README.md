@@ -21,8 +21,8 @@ This is my solution to the [Four card feature section challenge on Frontend Ment
 
 ### Links
 
-- Solution URL: [https://github.com/arne-witteler/four-card-feature-section]
-- Live Site URL: [Add live site URL here](https://four-card-feature-section-pi-gules.vercel.app]
+- Solution URL: [Frontend Mentor solution](https://github.com/arne-witteler/four-card-feature-section)
+- Live Site URL: [Live demo](https://four-card-feature-section-pi-gules.vercel.app]
 
 ## My process
 
