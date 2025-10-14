@@ -1,0 +1,137 @@
+@import url("variables.css");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  max-width: 550px;
+}
+
+header p {
+  text-align: center;
+}
+
+h1, h2, h3, p {
+  font-family: var(--font-sans);
+  color: var(--color-grey-500);
+}
+
+h1 {
+  font-weight: var(--font-weight-light);
+  font-size: 30px;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-weight: var(--font-weight-bold);
+  font-size: 30px;
+  margin-bottom: 0.5rem;
+}
+
+h3 {
+  font-weight: var(--font-weight-bold);
+  font-size: 20px;
+}
+
+p {
+  font-weight: var(--font-weight-regular);
+  font-size: 15px;
+  color: var(--color-grey-500);
+  line-height: 1.5;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.card__list {
+  display: grid;
+  grid-template-columns: 350px 350px 350px;
+  grid-template-rows: 100px 100px 100px 100px;
+  grid-template-areas: 
+    "eins zwei drei"
+    "vier zwei fuenf"
+    "vier sechs fuenf"
+    "sieben sechs acht"; 
+  gap: 2rem;
+}
+
+.card__list-item {
+  list-style: none;
+  border-radius: 8px;
+}
+
+.card__list-item-content {
+  padding: 2rem;
+}
+
+.card__list-item-content h3, p {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.card__list-item-content img {
+  float: right;
+}
+
+.supervisor {
+  grid-area: vier;
+  border-top: 4px solid var(--color-cyan);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+}
+
+.team-builder {
+  grid-area: zwei;
+  border-top: 4px solid var(--color-red);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+}
+
+.karma {
+  grid-area: sechs;
+  border-top: 4px solid var(--color-orange);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+}
+
+.calculator {
+  grid-area: fuenf;
+  border-top: 4px solid var(--color-blue);
+  box-shadow: 0 2rem 2rem rgba(0, 0, 0, 0.1);
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media (max-width: 1439px) {
+
+  h1, h2 {
+    font-size: 24px;
+  }
+  .card__list {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "vier"
+      "zwei"
+      "sechs"
+      "fuenf";
+    justify-items: center;
+  }
+
+  .card__list-item {
+    width: 350px;
+    height: 280px;
+  }
+}
